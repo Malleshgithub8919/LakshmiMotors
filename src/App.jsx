@@ -40,6 +40,13 @@ import galleryHyundai from './gallery-images/hyundai-suv.jpg';
 import galleryMahindra from './gallery-images/mahindra-suv.jpg';
 import galleryToyotaFront from './gallery-images/toyota-sedan-front.jpg';
 import galleryToyota from './gallery-images/toyota-sedan.jpg';
+import lakshmiShopExterior from './gallery-images/lakshmi-motors-shop-exterior.jpg';
+import lakshmiPartsCounter from './gallery-images/lakshmi-motors-parts-counter.jpg';
+import lakshmiParkingArea from './gallery-images/lakshmi-motors-parking-area.jpg';
+import lakshmiServiceYard from './gallery-images/lakshmi-motors-service-yard.jpg';
+import lakshmiWorkshopBay from './gallery-images/lakshmi-motors-workshop-bay.jpg';
+import lakshmiCarInspection from './gallery-images/lakshmi-motors-car-inspection.jpg';
+import lakshmiServiceBay from './gallery-images/lakshmi-motors-service-bay.jpg';
 import ecuDiagnostics from './service-images/ecu-diagnostics.jpg';
 import ecuElectronics from './service-images/ecu-electronics.jpg';
 import serviceBodywork from './service-images/denting-painting.jpg';
@@ -60,6 +67,7 @@ import servicesPageBanner from './services-page-banner.jpg';
 import contactPageBanner from './contact-page-banner.jpg';
 import galleryBanner from './gallery-banner.png';
 import lakshmiMotorsBanner from './lakshmi-motors-banner.png';
+import lakshmiWorkshopExterior from './lakshmi-motors-images/lakshmi-motors-workshop-exterior.jpg';
 import lakshmiEngineRepair from './lakshmi-motors-images/engine-repair.jpg';
 import lakshmiCarPainting from './lakshmi-motors-images/car-painting.jpg';
 import lakshmiEngineDiagnostics from './lakshmi-motors-images/engine-diagnostics.jpg';
@@ -69,6 +77,7 @@ import lakshmiWheelAlignment from './lakshmi-motors-images/wheel-alignment.jpg';
 import lakshmiVehicleDiagnostics from './lakshmi-motors-images/vehicle-diagnostics.jpg';
 import lakshmiHeadlightRestoration from './lakshmi-motors-images/headlight-restoration.jpg';
 import sparePartsBanner from './spare-parts-banner.png';
+import sparePartsShopExterior from './spare-parts-images/lakshmi-motors-spare-parts-exterior.jpg';
 import sparePartsBattery from './spare-parts-images/car-battery.jpg';
 import sparePartsBrakes from './spare-parts-images/brake-components.jpg';
 import sparePartsSuspensionStrut from './spare-parts-images/suspension-strut.jpg';
@@ -90,6 +99,13 @@ import lmCarZoneSuv from './lm-car-zone-images/white-suv-front.png';
 import lmCarZoneToyotaMpv from './lm-car-zone-images/toyota-mpv-front.png';
 import lmCarZoneSedanFront from './lm-car-zone-images/white-sedan-front.png';
 import lmCarZoneSedanSide from './lm-car-zone-images/white-sedan-side.png';
+import lmCarZoneExterior from './lm-car-zone-images/lm-car-zone-exterior.jpg';
+import lmCarZoneEntrance from './lm-car-zone-images/lm-car-zone-entrance.jpg';
+import lmCarZoneWorkshop from './lm-car-zone-images/lm-car-zone-workshop.jpg';
+import lmCarZoneReception from './lm-car-zone-images/lm-car-zone-reception.jpg';
+import lmCarZoneShowroom from './lm-car-zone-images/lm-car-zone-showroom.jpg';
+import lmCarZoneParking from './lm-car-zone-images/lm-car-zone-parking.jpg';
+import lmCarZonePartsArea from './lm-car-zone-images/lm-car-zone-parts-area.jpg';
 
 const phones = ['9912624071', '7207724071', '9849027127'];
 const whatsappNumber = (import.meta.env.VITE_WHATSAPP_NUMBER || '919912624071').replace(/\D/g, '');
@@ -115,16 +131,16 @@ const divisions = [
     summary: 'Car repair, diagnostics and automotive service enquiries.',
     href: '/services/lakshmi-motors',
     icon: Wrench,
-    image: serviceWorkshop,
-    imageAlt: 'Illustrative automotive workshop and vehicle repair service'
+    image: lakshmiWorkshopExterior,
+    imageAlt: 'Lakshmi Motors workshop exterior with vehicles in the service area'
   },
   {
     name: 'Laxmi Motors Spare Parts',
     summary: 'Enquiries for car spare parts, accessories and replacement parts.',
     href: '/services/spare-parts',
     icon: Boxes,
-    image: sparePartsBattery,
-    imageAlt: 'Illustrative automotive spare parts and replacement components'
+    image: sparePartsShopExterior,
+    imageAlt: 'Lakshmi Motors spare parts shop exterior and storefront sign'
   },
   {
     name: 'Lakshmi More Digital Motors',
@@ -139,8 +155,8 @@ const divisions = [
     summary: 'Used-car enquiries and availability by direct contact.',
     href: '/services/lm-car-zone',
     icon: CarFront,
-    image: galleryMahindra,
-    imageAlt: 'Illustrative used-car photograph; not a current vehicle listing'
+    image: lmCarZoneExterior,
+    imageAlt: 'LM Cars Zone roadside sign and exterior'
   }
 ];
 
@@ -351,11 +367,25 @@ const lmCarZoneImages = [
   { src: lmCarZoneSuv, name: 'SUV - front view', alt: 'White SUV photographed at a car lot' },
   { src: lmCarZoneToyotaMpv, name: 'MPV - front view', alt: 'Silver MPV photographed from the front' },
   { src: lmCarZoneSedanFront, name: 'Sedan - front view', alt: 'White sedan photographed from the front' },
-  { src: lmCarZoneSedanSide, name: 'Sedan - side view', alt: 'White sedan photographed from the side' }
+  { src: lmCarZoneSedanSide, name: 'Sedan - side view', alt: 'White sedan photographed from the side' },
+  { src: lmCarZoneExterior, name: 'LM Car Zone exterior', alt: 'LM Cars Zone roadside sign and exterior' },
+  { src: lmCarZoneEntrance, name: 'LM Car Zone entrance', alt: 'LM Car Zone entrance and outdoor area' },
+  { src: lmCarZoneWorkshop, name: 'Vehicle service area', alt: 'LM Car Zone covered vehicle service area' },
+  { src: lmCarZoneReception, name: 'Customer reception', alt: 'LM Car Zone reception area' },
+  { src: lmCarZoneShowroom, name: 'Showroom and accessories', alt: 'LM Car Zone indoor showroom and automotive accessories' },
+  { src: lmCarZoneParking, name: 'Covered parking', alt: 'LM Car Zone covered parking area with vehicles' },
+  { src: lmCarZonePartsArea, name: 'Automotive parts area', alt: 'LM Car Zone automotive parts and service area' }
 ];
 
 const galleryImages = Array.from(new Map([
   ...featuredGalleryImages,
+  { src: lakshmiShopExterior, title: 'Lakshmi Motors shop exterior', category: 'Workshop Photos', alt: 'Lakshmi Motors auto mobile shop exterior and roadside sign' },
+  { src: lakshmiPartsCounter, title: 'Spare parts counter', category: 'Workshop Photos', alt: 'Lakshmi Motors spare parts counter and automotive components' },
+  { src: lakshmiParkingArea, title: 'Vehicle parking area', category: 'Workshop Photos', alt: 'Lakshmi Motors vehicle parking and service area' },
+  { src: lakshmiServiceYard, title: 'Vehicle service yard', category: 'Workshop Photos', alt: 'Lakshmi Motors vehicle service yard with a repair vehicle' },
+  { src: lakshmiWorkshopBay, title: 'Workshop service bay', category: 'Workshop Photos', alt: 'Lakshmi Motors workshop bay and vehicle maintenance area' },
+  { src: lakshmiCarInspection, title: 'Car inspection and repair', category: 'Workshop Photos', alt: 'Lakshmi Motors car inspection and workshop repair area' },
+  { src: lakshmiServiceBay, title: 'Vehicle service work area', category: 'Workshop Photos', alt: 'Lakshmi Motors vehicle service work area and workshop' },
   ...lakshmiMotorsImages.map(({ src, name, alt }) => ({
     src, title: name, category: 'Car Repairs', alt
   })),
@@ -382,6 +412,17 @@ const galleryImages = Array.from(new Map([
   { src: serviceLights, title: 'Windshields and lights', category: 'Car Repairs', alt: 'Illustrative automotive windshield and lighting service' }
 ].map((image) => [image.src, image])).values());
 
+const homeGalleryImages = [
+  { src: sparePartsShopExterior, title: 'Spare parts shop', category: 'Spare Parts', alt: 'Lakshmi Motors spare parts shop exterior and storefront sign' },
+  { src: lmCarZoneWorkshop, title: 'LM Car Zone workshop', category: 'LM Car Zone', alt: 'LM Car Zone covered vehicle service area' },
+  { src: lmCarZoneShowroom, title: 'LM Car Zone showroom', category: 'LM Car Zone', alt: 'LM Car Zone indoor showroom and automotive accessories' },
+  { src: lakshmiCarInspection, title: 'Lakshmi Motors workshop', category: 'Lakshmi Motors', alt: 'Lakshmi Motors car inspection and workshop repair area' },
+  { src: digitalCarMeter, title: 'Car digital meter repair', category: 'Digital Motors', alt: 'Car instrument cluster at a digital meter repair bench' },
+  { src: digitalBikeMeter, title: 'Bike digital meter repair', category: 'Digital Motors', alt: 'Motorcycle digital instrument cluster' },
+  { src: digitalKeyProgramming, title: 'Vehicle key programming', category: 'Digital Motors', alt: 'Vehicle key and diagnostic tablet used for key programming' },
+  { src: digitalCarDiagnostics, title: 'Digital car diagnostics', category: 'Digital Motors', alt: 'Vehicle diagnostic laptop connected to a car' }
+];
+
 const navigation = [
   ['Home', '/'],
   ['About Us', '/about'],
@@ -400,7 +441,7 @@ const businessServiceGroups = [
   {
     name: 'Lakshmi Motors',
     href: '/services/lakshmi-motors',
-    image: serviceWorkshop,
+    image: lakshmiWorkshopExterior,
     description: 'Repair, maintenance and specialist vehicle service enquiries.',
     serviceTitles: [
       'All Cars A–Z Repairs',
@@ -417,7 +458,7 @@ const businessServiceGroups = [
   {
     name: 'Laxmi Motors Spare Parts',
     href: '/services/spare-parts',
-    image: sparePartsBattery,
+    image: sparePartsShopExterior,
     description: 'Enquire about replacement parts and automotive accessories.',
     serviceTitles: ['All Cars A–Z Spare Parts', 'Automotive Spare Parts', 'Vehicle Parts Enquiries']
   },
@@ -438,7 +479,7 @@ const businessServiceGroups = [
   {
     name: 'LM Car Zone',
     href: '/services/lm-car-zone',
-    image: galleryToyota,
+    image: lmCarZoneExterior,
     description: 'Ask the team directly about used-car availability and details.',
     serviceTitles: ['Used Car Sales', 'Used Vehicle Enquiries']
   }
@@ -1079,10 +1120,10 @@ function Home() {
             eyebrow="AUTOMOTIVE GALLERY"
             title="A closer look at"
             accent="our services"
-            description="Illustrative automotive imagery across repairs, parts, digital services and vehicles."
+            description="Photos from our business locations, vehicle service areas and spare parts shop."
           />
           <div className="home-gallery-grid">
-            {galleryImages.slice(0, 4).map((image) => (
+            {homeGalleryImages.map((image) => (
               <figure key={image.title}>
                 <img src={image.src} alt={image.alt} loading="lazy" decoding="async" />
                 <figcaption>{image.category}</figcaption>
